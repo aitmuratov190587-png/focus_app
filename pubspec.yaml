@@ -1,0 +1,24 @@
+name: focus_app
+description: "A new Flutter project for focus and notification management."
+publish_to: 'none' # Privat loyiha bo'lgani uchun pub.dev'ga chiqib ketishini to'sadi
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Terminal talab qilgan eng oxirgi va barqaror versiya
+  flutter_notification_listener: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
